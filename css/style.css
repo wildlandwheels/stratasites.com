@@ -1,10 +1,10 @@
 :root {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', system-ui, sans-serif;
 }
 
 @supports (font-variation-settings: normal) {
     :root {
-        font-family: 'Inter var', sans-serif;
+        font-family: 'InterVariable', 'Inter', system-ui, sans-serif;
     }
 }
 
@@ -18,26 +18,17 @@ body {
     color: #f8f9fa;
     background: #212529;
     text-align: center;
-
-    /* display: flex;
-    flex-direction: column;
-    justify-content: space-between; */
 }
 
 .logo {
     padding: 0;
     margin: 0;
-    text-shadow: 0 0 2px black;
+    font-size: 1.5em;
+    font-weight: 700;
 }
 
 .header-footer {
-    padding-bottom: 20px;
-    padding-top: 20px;
-}
-
-.header-footer {
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding-block: 20px;
 }
 
 .footer {
@@ -47,7 +38,7 @@ body {
 .hero {
     margin-bottom: auto;
     margin-top: auto;
-    width: 50%;
+    width: min(100% - 2rem, 42rem);
     flex: auto;
     display: flex;
     flex-grow: 1;
@@ -59,5 +50,5 @@ body {
 .main {
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100svh;
 }
